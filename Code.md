@@ -1,8 +1,10 @@
 ## Aho-Corasick
 This addon can use the Aho-Corasick algorithm to match keywords.  
 It's modified from [this project](https://github.com/jgrahamc/aho-corasick-lua). Related code is in AC.lua.  
-In lua it creates many sub-strings, which will consume much memory.  
-But it at least uses little CPU when matching words.
+In lua it creates many sub-strings and tables, which will consume much memory.  
+But it at least uses little CPU when matching words.  
+
+I managed to reduced memory usage by half. xD  
 
 ## Benchmark for ECFfilter
 In ECFfilter related functions, most time consuming parts are:
