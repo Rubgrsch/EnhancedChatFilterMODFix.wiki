@@ -1,5 +1,5 @@
+* [Manual/使用说明](https://github.com/Rubgrsch/EnhancedChatFilterMODFix/wiki/Manual)
 * [ChangeLog](https://github.com/Rubgrsch/EnhancedChatFilterMODFix/wiki/ChangeLog)
   * [BfA (8.x)](https://github.com/Rubgrsch/EnhancedChatFilterMODFix/wiki/ChangeLog-Battle-for-Azeroth)
   * [Legion (7.x)](https://github.com/Rubgrsch/EnhancedChatFilterMODFix/wiki/ChangeLog-Legion)
 * [Code](https://github.com/Rubgrsch/EnhancedChatFilterMODFix/wiki/Code)
-* [Manual](https://github.com/Rubgrsch/EnhancedChatFilterMODFix/wiki/Manual)
